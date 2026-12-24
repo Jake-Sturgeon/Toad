@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Toad in the hole",
+  "short_name": "Toad",
+  "description": "The Sussex pub game. Flick brass toads at the lead and count down from 31.",
+  "lang": "en-GB",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2e6cc",
+  "theme_color": "#211c1f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
